@@ -1,0 +1,5 @@
+![alt text](prog1.c.png)
+![alt text](prog2.png)
+![alt text](prog3.png)
+![alt text](prog4.png)
+![alt text](prog5.png)
